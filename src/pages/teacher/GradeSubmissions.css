@@ -1,0 +1,197 @@
+.grade-submissions {
+  padding: 20px;
+  background: var(--color-blueD-main);
+  height: 100%;
+  color: var(--color-white-FFF);
+  overflow: hidden;
+}
+
+.grade-submissions h1 {
+  color: var(--color-white-FFF);
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: var(--font-size-30);
+}
+
+.submissions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  height: calc(100% - 100px);
+}
+
+.submissions-list {
+  background: var(--color-blueD-main-blur);
+  border: 1px solid rgba(255, 255, 255, 0.285);
+  border-radius: 12px;
+  padding: 20px;
+  overflow-y: auto;
+  backdrop-filter: blur(10px);
+}
+
+.submissions-list h2 {
+  color: var(--color-white-FFF);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.285);
+}
+
+.submission-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.submission-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+.submission-card.selected {
+  border-color: #00985b;
+  background: rgba(0, 152, 91, 0.2);
+}
+
+.submission-card h3 {
+  margin: 0 0 10px 0;
+  color: var(--color-white-FFF);
+}
+
+.submission-card p {
+  margin: 5px 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--font-size-14);
+}
+
+.view-btn {
+  background: #00985b;
+  color: var(--color-white-FFF);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.view-btn:hover {
+  background: #00985b4d;
+  backdrop-filter: blur(10px);
+}
+
+.grading-panel {
+  background: var(--color-blueD-main-blur);
+  border: 1px solid rgba(255, 255, 255, 0.285);
+  border-radius: 12px;
+  padding: 20px;
+  overflow-y: auto;
+  backdrop-filter: blur(10px);
+}
+
+.grade-form h2 {
+  color: var(--color-white-FFF);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.285);
+}
+
+.submission-info {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.submission-info h3 {
+  margin: 0 0 10px 0;
+  color: var(--color-white-FFF);
+}
+
+.submission-info p {
+  margin: 5px 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: var(--font-weight-600);
+  color: var(--color-white-FFF);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.285);
+  border-radius: 6px;
+  font-size: var(--font-size-16);
+  background: var(--color-blueD-main);
+  color: var(--color-white-FFF);
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #00985b;
+  box-shadow: 0 0 0 2px rgba(0, 152, 91, 0.25);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.grade-btn {
+  background: #00985b;
+  color: var(--color-white-FFF);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: var(--font-size-16);
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.grade-btn:hover {
+  background: #00985b4d;
+  backdrop-filter: blur(10px);
+}
+
+.cancel-btn {
+  background: #6c757d;
+  color: var(--color-white-FFF);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: var(--font-size-16);
+  transition: background 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #545b62;
+}
+
+.no-selection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--font-size-18);
+}

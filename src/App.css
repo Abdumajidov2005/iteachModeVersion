@@ -1,0 +1,74 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Ubuntu", sans-serif;
+}
+
+body {
+  background-color: var(--color-blueD-main);
+  color: var(--color-white-FFF);
+  line-height: 1.6;
+}
+
+.main_panel {
+  display: flex;
+  min-height: 100vh;
+}
+
+.panel_body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Utility Classes */
+.displays {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.displays_center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main_panel {
+    flex-direction: column;
+  }
+}
+
+/* Toast Customization */
+.Toastify__toast {
+  border-radius: 8px;
+  background: var(--color-blueD-main) !important;
+  color: var(--color-white-FFF) !important;
+  border: 1px solid rgba(255, 255, 255, 0.285);
+}
+
+.Toastify__toast--success {
+  background: #00985b !important;
+}
+
+.Toastify__toast--error {
+  background: #dc3545 !important;
+}
+
+.Toastify__toast--info {
+  background: #17a2b8 !important;
+}
+
+.Toastify__toast--warning {
+  background: #ffc107 !important;
+  color: #212529 !important;
+}
+
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.7) !important;
+}

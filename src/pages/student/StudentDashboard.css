@@ -1,0 +1,246 @@
+.student-dashboard {
+  padding: 20px;
+  background: var(--color-blueD-main);
+  height: 100%;
+  color: var(--color-white-FFF);
+  overflow-y: auto;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.285);
+}
+
+.dashboard-header h1 {
+  color: var(--color-white-FFF);
+  margin: 0 0 10px 0;
+  font-size: var(--font-size-30);
+  font-weight: var(--font-weight-600);
+}
+
+.dashboard-header p {
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+  font-size: var(--font-size-18);
+}
+
+.assignments-section h2,
+.my-submissions h2 {
+  color: var(--color-white-FFF);
+  margin-bottom: 20px;
+  font-size: var(--font-size-20);
+}
+
+.assignment-card {
+  background: var(--color-blueD-main-blur);
+  border: 1px solid rgba(255, 255, 255, 0.285);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.assignment-card:hover {
+  border-color: #00985b;
+  box-shadow: 0 4px 8px rgba(0, 152, 91, 0.15);
+}
+
+.assignment-card.overdue {
+  border-left: 5px solid #dc3545;
+  background: rgba(220, 53, 69, 0.1);
+}
+
+.assignment-header {
+  margin-bottom: 15px;
+}
+
+.assignment-header h3 {
+  margin: 0 0 10px 0;
+  color: var(--color-white-FFF);
+  font-size: var(--font-size-18);
+}
+
+.assignment-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.teacher {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: var(--font-weight-500);
+}
+
+.due-date {
+  background: #00985b;
+  color: var(--color-white-FFF);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-600);
+}
+
+.due-date.overdue {
+  background: #dc3545;
+}
+
+.assignment-description {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.submission-status {
+  background: rgba(0, 152, 91, 0.2);
+  border: 1px solid rgba(0, 152, 91, 0.4);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.submitted-info h4 {
+  color: #00985b;
+  margin: 0 0 15px 0;
+}
+
+.submitted-info p {
+  margin: 8px 0;
+  color: var(--color-white-FFF);
+}
+
+.grade-info {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(0, 152, 91, 0.4);
+}
+
+.grade-info p {
+  margin: 5px 0;
+  color: var(--color-white-FFF);
+}
+
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.file-upload {
+  position: relative;
+}
+
+.file-upload input[type="file"] {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.file-label {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #00985b;
+  color: var(--color-white-FFF);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+  font-weight: var(--font-weight-500);
+}
+
+.file-label:hover {
+  background: #00985b4d;
+  backdrop-filter: blur(10px);
+}
+
+.submit-btn {
+  background: #00985b;
+  color: var(--color-white-FFF);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: var(--font-size-16);
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+  align-self: flex-start;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #00985b4d;
+  backdrop-filter: blur(10px);
+}
+
+.submit-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.my-submissions {
+  margin-top: 40px;
+}
+
+.submission-card {
+  background: var(--color-blueD-main-blur);
+  border: 1px solid rgba(255, 255, 255, 0.285);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.submission-card h3 {
+  margin: 0 0 15px 0;
+  color: var(--color-white-FFF);
+}
+
+.submission-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.submission-details p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: var(--font-weight-600);
+  text-transform: uppercase;
+}
+
+.status.submitted {
+  background: #00985b;
+  color: var(--color-white-FFF);
+}
+
+.status.graded {
+  background: #00985b;
+  color: var(--color-white-FFF);
+}
+
+.grade-section {
+  background: rgba(0, 152, 91, 0.2);
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #00985b;
+}
+
+.grade-section h4 {
+  margin: 0 0 10px 0;
+  color: #00985b;
+}
+
+.grade-section p {
+  margin: 5px 0;
+  color: var(--color-white-FFF);
+}

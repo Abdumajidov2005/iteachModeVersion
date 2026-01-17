@@ -30,15 +30,13 @@ function Login({ role, setRole }) {
   useEffect(() => {
     if (!role) return;
 
-    if (role === "admin" || role === "manager") {
+    if (role === "admin") {
+      navigate("/admin", { replace: true });
+    } else if (role === "manager") {
       navigate("/", { replace: true });
-    }
-
-    if (role === "teacher") {
+    } else if (role === "teacher") {
       navigate("/teacher/dashboard", { replace: true });
-    }
-
-    if (role === "student") {
+    } else if (role === "student") {
       navigate("/student/dashboard", { replace: true });
     }
   }, [role, navigate]);

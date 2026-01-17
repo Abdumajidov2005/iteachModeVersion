@@ -1,0 +1,89 @@
+.dashboard {
+  padding: 20px;
+  background: var(--color-blueD-main);
+  height: 100%;
+  color: var(--color-white-FFF);
+  overflow-y: auto;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+  text-align: center;
+  padding-bottom: 20px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.285);
+}
+
+.dashboard-header h1 {
+  color: var(--color-white-FFF);
+  margin: 0 0 10px 0;
+  font-size: var(--font-size-40);
+  font-weight: var(--font-weight-600);
+}
+
+.dashboard-header p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--font-size-18);
+  margin: 0;
+}
+
+.dashboard-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.welcome-card {
+  background: var(--color-blueD-main-blur);
+  border: 1px solid rgba(255, 255, 255, 0.285);
+  border-radius: 15px;
+  padding: 40px;
+  max-width: 600px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.welcome-card h2 {
+  color: var(--color-white-FFF);
+  margin-bottom: 20px;
+  font-size: var(--font-size-30);
+}
+
+.welcome-card p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 30px;
+  font-size: var(--font-size-18);
+  line-height: 1.6;
+}
+
+.welcome-card ul {
+  list-style: none;
+  text-align: left;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.welcome-card li {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 10px;
+  font-size: var(--font-size-16);
+  padding: 8px 0;
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 10px;
+  }
+  
+  .welcome-card {
+    padding: 20px;
+  }
+  
+  .dashboard-header h1 {
+    font-size: var(--font-size-30);
+  }
+  
+  .welcome-card h2 {
+    font-size: var(--font-size-20);
+  }
+}
